@@ -1,0 +1,5 @@
+Top 3 Most Common Cuisines
+--------------------------
+North Indian: 3960 restaurants (41.50%)
+Chinese: 2735 restaurants (28.66%)
+Fast Food: 1986 restaurants (20.81%)
